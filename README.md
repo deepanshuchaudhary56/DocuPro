@@ -4,8 +4,8 @@
 **Internship Details**
 
 -Company Name: CODTECH IT SOLUTIONS
--Name: Shweta
--Intern ID: CT06DM136
+-Name: Deepanshu Chaudhary
+-Intern ID: CT06DN955
 -Domain: Web Development
 -Duration: 6 Weeks
 -Mentor: Neela Santosh
@@ -97,15 +97,8 @@ Contributions are welcome! If you would like to contribute to this project, plea
 
 ---
 
-**Author:**
 
-[Shweta](https://github.com/shwetarx)
 
----
-
-**Contact:**
-
-For inquiries or support, please contact [shwetarx@gmail.com](mailto:shwetarx@gmail.com).
 
 ---
 

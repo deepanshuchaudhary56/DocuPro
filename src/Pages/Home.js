@@ -73,8 +73,8 @@ const Home = () => {
       </div>
 
       <footer>
-        <h4>Built with ❤️ by{' '}
-          <a href='https://github.com/shwetarx'>Shweta</a>
+        <h4>Built with ❤️ by Deepanshu
+         
         </h4>
       </footer>
     </div>
